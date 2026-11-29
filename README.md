@@ -31,6 +31,17 @@ repository/
 ├── README.md
 ├── SDVED_TDA.json
 ├── ICC_pic.png
+├── checkpoint/
+    ├── checkpoint_brightF.pth
+    ├── checkpoint_brightM.pth
+    ├── checkpoint_thickF.pth
+    ├── checkpoint_thickM.pth
+    ├── checkpoint_magneticF.pth
+    ├── checkpoint_magneticM.pth
+    ├── checkpoint_pureF.pth
+    ├── checkpoint_pureM.pth
+    ├── checkpoint_softF.pth
+    └── checkpoint_softM.pth            
 └── Codes/
     ├── README.md                  # Code usage guide
     ├── requirements.txt
