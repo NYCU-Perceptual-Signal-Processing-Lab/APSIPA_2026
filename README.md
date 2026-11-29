@@ -275,4 +275,4 @@ For questions about the dataset or implementation, please open an issue in this 
 
 **Hsi-Min Yuan** at **simon4ni.ee13@nycu.edu.tw**.
 
-**Perceptual Signal Process Lab @ National Yang Ming Chiao Tung University** at **percept711@gmail.com**.
+**Perception Signal Processing Lab. @ National Yang Ming Chiao Tung University** at **percept711@gmail.com**.
