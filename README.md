@@ -52,6 +52,8 @@ The dataset release provides annotation labels and an inter-rater reliability fi
 
 For original SDVED, please see & contact : https://ccmusic-database.github.io/database/ccm.html#shou2 find : `歌唱干声评价数据集`
 
+Or see : https://huggingface.co/datasets/ccmusic-database/acapella
+
 
 ### Dataset overview
 
@@ -185,7 +187,8 @@ paper_labels = [
 
 - These labels describe perceived timbre attributes, rather than a single overall singing quality score.
 - The manuscript uses train/test partition at the singer level. Keep samples from the same singer together when constructing evaluation splits to avoid singer overlap.
-- In our work, we use `LYR`,`LZQ` as female test singer (2/13) and `TGL` as male test singer (1/9). All reported SDVED-TDA test results are measured on these data and remain unseen during the training process.
+- In our work, we use `LYR`,`LZQ` as female test singer (2/13) and `LYH` as male test singer (1/9). All reported SDVED-TDA test results are measured on these data and remain unseen during the training process.
+- `LYR` is singer11 (singer_id=10), `LZQ` is singer10 (singer_id=9), `LYH` is singer12 (singer_id=11) if you download SDVED from huggingface.
 - The dataset is limited to 132 samples from 22 singers; consider this scope when interpreting generalization results.
 
 ## Training and evaluation
@@ -207,6 +210,29 @@ The manuscript uses official source-domain splits and a singer-disjoint target t
 The public defaults also differ from the manuscript in some optimization settings. Exact paper reproduction requires the corresponding experiment settings, split manifests, and evaluation protocol. See the code guide for details.
 
 The annotations describe perceived timbre attributes rather than overall singing quality. The dataset contains 132 samples from 22 singers, which limits the scope of generalization claims.
+
+**checkpoints are now avaliable now!**
+
+The test MAE results are slightly different from those reported in the paper due to inference flow optimization, the metric now are 
+
+MAE mean : 0.85 / MAE STD. : 0.19 
+
+The result detail across all descriptors are shown below:
+
+| Descriptor | MAE |
+| --- | --- |
+| brightF | 1.02 |
+| brightM | 0.90 |
+| thickF | 1.11 |
+| thickM | 0.41 |
+| magneticF | 0.71 |
+| magneticM | 0.86 |
+| pureF | 0.81 |
+| pureM | 0.80 |
+| softF | 0.88 |
+| softM | 1.03 |
+
+
 
 
 ## Citation
