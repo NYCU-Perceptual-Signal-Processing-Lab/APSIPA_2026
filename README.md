@@ -281,8 +281,7 @@ The result detail across all descriptors are shown below:
 | softF | 0.88 |
 | softM | 1.03 |
 
-
-
+To reproduce the checkpoint MAEs, see the [reproduction guide](Codes/REPRODUCE_RELEASE.md) and the [44-D normalization statistics](Codes/normalization_44d.json).
 
 ## Citation
 If you use our SDVED-TDA dataset or other referring codes, please cite the following paper:(provided when APSIPA 2026 paper released !)
