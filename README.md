@@ -194,6 +194,44 @@ paper_labels = [
     for record in records
 ]
 ```
+## For those using SDVED from huggingface
+
+Since the singer id and song id is labeled differnely from those downloaded from the CCmusic website, here are the corresopding mapping:
+
+| Singer ID we use (CCmusic) | Huggingface | `singer_id`（From 0） |
+|---|---|---|
+| DH | singer1 | 0 |
+| DZW | singer2 | 1 |
+| DL | singer3 | 2 |
+| GY | singer4 | 3 |
+| HYW | singer5 | 4 |
+| HY | singer6 | 5 |
+| KYX | singer7 | 6 |
+| LJQ | singer8 | 7 |
+| LX | singer9 | 8 |
+| LZQ | singer10 | 9 |
+| LYR | singer11 | 10 |
+| LYH | singer12 | 11 |
+| OYYX | singer13 | 12 |
+| SCX | singer14 | 13 |
+| TGL | singer15 | 14 |
+| WHL | singer16 | 15 |
+| WZB | singer17 | 16 |
+| WYW | singer18 | 17 |
+| YFC | singer19 | 18 |
+| YHD | singer20 | 19 |
+| YHA | singer21 | 20 |
+| YYH | singer22 | 21 |
+
+| Song ID we use (CCmusic) | Huggingface |
+|---|---|
+| 但愿人长久 | song1 |
+| 我只在乎你 | song2 |
+| 甜蜜蜜 | song3 |
+| 如果没有你 | song4 |
+| 至少还有你 | song5 |
+| 月亮代表我的心 | song6 |
+
 ## Evaluation notes
 
 - These labels describe perceived timbre attributes, rather than a single overall singing quality score.
